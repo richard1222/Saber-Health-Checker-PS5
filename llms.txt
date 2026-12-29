@@ -1,0 +1,9 @@
+# Saber Health Checker
+
+PS5 storage and read-speed checker tile.
+
+Status: Built and verified locally 2026-12-29; not installed yet. Title ID and port need a fresh check before install.
+
+Author: Richard (Saber). Contributor: Saber (Muse).
+No game files included. Source is in src/. README.md is the main doc.
+Discord: https://discord.gg/kxjXMva2NG
